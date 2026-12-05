@@ -1,0 +1,23 @@
+Cargo.lock
+  s_cabb2715299875::t_bca58456ee2150 57,59,79,81,91,93
+Cargo.toml
+  s_cabb2715299875::t_f2c915dadff3e1 5
+rust-toolchain.toml
+  s_cabb2715299875::t_b8e7dc7cd3f70a 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8df1f70305a94915061155ab2e70e94e835ac163",
+  "prompts": {},
+  "sessions": {
+    "s_cabb2715299875": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4a6af2a8-d2cb-4c52-834a-2b6e632d8d65",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
